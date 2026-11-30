@@ -1,0 +1,30 @@
+# Xcode (the project is generated from project.yml by XcodeGen)
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+.swiftpm/
+.build/
+build/
+
+# Native artifacts produced by scripts/bootstrap.sh
+/OpenZiloKit/Vendor/*.xcframework
+/OpenZiloKit/Sources/LibOpenZilo/libopenzilo.swift
+
+# Local signing overrides
+/Config/Local.xcconfig
+
+*.ipa
+*.xcarchive/
+*.dSYM/
+*.dSYM.zip
+*.mobileprovision
+*.provisionprofile
+*.p8
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+.DS_Store

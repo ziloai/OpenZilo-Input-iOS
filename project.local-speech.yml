@@ -1,0 +1,13 @@
+include:
+  - project.yml
+
+targets:
+  OpenZilo:
+    sources:
+      - path: build/local-speech/sensevoice-int8-v1
+        type: folder
+        buildPhase: resources
+    settings:
+      configs:
+        Release:
+          EXCLUDED_SOURCE_FILE_NAMES: "$(inherited) sensevoice-int8-v1"

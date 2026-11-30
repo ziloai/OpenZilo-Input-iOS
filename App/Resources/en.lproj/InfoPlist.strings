@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "OpenZilo";
+"NSBluetoothAlwaysUsageDescription" = "OpenZilo connects to your ring over Bluetooth to show its status, update firmware and receive dictation audio.";
+"NSMicrophoneUsageDescription" = "OpenZilo uses the microphone so the other person can speak during live translation.";
+"NSSpeechRecognitionUsageDescription" = "OpenZilo can transcribe ring dictation with Apple's on-device speech recognition when you choose the System recognizer.";
+"NSCameraUsageDescription" = "OpenZilo uses the camera to track where your phone moves while guiding you to a lost ring. Nothing is recorded.";

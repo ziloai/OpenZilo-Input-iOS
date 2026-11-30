@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "OpenZilo";
+"NSBluetoothAlwaysUsageDescription" = "OpenZilo 通过蓝牙连接你的戒指，用于显示状态、升级固件和接收语音输入音频。";
+"NSMicrophoneUsageDescription" = "OpenZilo 在同传时使用麦克风收听对方说话。";
+"NSSpeechRecognitionUsageDescription" = "选择“系统识别”时，OpenZilo 会使用 iOS 设备端语音识别转写戒指语音。";
+"NSCameraUsageDescription" = "寻找戒指时，OpenZilo 用相机追踪手机的移动来指引方向，不会录制或保存画面。";

@@ -1,0 +1,21 @@
+OpenZilo Input for iOS
+
+This app is a port of OpenZilo Connect and OpenZilo Input for Android.
+OpenZilo Input for iOS, OpenZilo Connect, OpenZilo Input, and libopenzilo are
+licensed under the Mozilla Public License 2.0.
+The corresponding source for OpenZilo Input for iOS is available at:
+https://github.com/ziloai/OpenZilo-Input-iOS
+The corresponding source for Connect is available at:
+https://github.com/ziloai/OpenZilo-Connect
+The corresponding source for OpenZilo Input is available at:
+https://github.com/ziloai/OpenZilo-Input
+This app's libopenzilo source is tagged at:
+https://github.com/ziloai/libopenzilo/tree/v0.1.1
+
+sherpa-onnx (including its statically linked ONNX Runtime build) is licensed under the
+Apache License 2.0:
+https://github.com/k2-fsa/sherpa-onnx
+This app uses the unmodified sherpa-onnx v2.0.1 iOS framework.
+
+Speech models (SenseVoice, streaming Zipformer) are downloaded at the user's request and
+are subject to their own licenses, linked from the Dictation tab.

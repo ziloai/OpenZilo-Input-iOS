@@ -1,0 +1,25 @@
+// Shared build settings. Put your signing team and any identifier overrides in
+// Config/Local.xcconfig (ignored by git), for example:
+//
+//   DEVELOPMENT_TEAM = ABCDE12345
+//   OPENZILO_BUNDLE_ID = com.example.openzilo
+//   OPENZILO_APP_GROUP = group.com.example.openzilo
+
+OPENZILO_BUNDLE_ID = com.openzilo.connect
+OPENZILO_APP_GROUP = group.com.openzilo.connect
+// Default Doubao streaming ASR key for the Translate tab (set it in Local.xcconfig; it can
+// also be entered in the app).
+DOUBAO_API_KEY =
+
+MARKETING_VERSION = 0.1.0
+CURRENT_PROJECT_VERSION = 3
+
+IPHONEOS_DEPLOYMENT_TARGET = 17.0
+TARGETED_DEVICE_FAMILY = 1
+SWIFT_VERSION = 5.0
+SWIFT_STRICT_CONCURRENCY = minimal
+CODE_SIGN_STYLE = Automatic
+ENABLE_USER_SCRIPT_SANDBOXING = YES
+LOCALIZATION_PREFERS_STRING_CATALOGS = NO
+
+#include? "Local.xcconfig"
