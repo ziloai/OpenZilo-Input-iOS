@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: blacksmith-6vcpu-macos-15
+    runs-on: macos-15
     timeout-minutes: 60
     outputs:
       version: ${{ steps.version.outputs.version }}
@@ -108,7 +108,7 @@ jobs:
   publish:
     if: startsWith(github.ref, 'refs/tags/')
     needs: build
-    runs-on: blacksmith-2vcpu-ubuntu-2404
+    runs-on: ubuntu-24.04
     permissions:
       contents: write
     env:
